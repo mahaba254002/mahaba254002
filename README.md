@@ -1,44 +1,68 @@
-# Hi, I'm Mahaba Salim
+<h1 align="center">Bakari Salim Mahaba</h1>
+<p align="center"><b>Data & AI · Networking · Cloud Security</b></p>
+<p align="center">Computer Science graduate (Data Science) and published ML researcher, now focused on secure, scalable networks and cloud systems.</p>
 
-Computer Science graduate (BSc, Data Science major) based in Kuala Lumpur.
-I build machine learning and data projects, and I am expanding into **cloud and networking**.
+---
 
-- 🔬 [Google Scholar](https://scholar.google.com/citations?user=fo83NOYAAAAJ&hl=en)
-- 💼 [LinkedIn](https://www.linkedin.com/in/mahaba-salim/)
-- 📫 Open to roles in data, AI, cloud and networking
+### About
 
-## Publication
+- BSc Computer Science (Data Science), Albukhary International University, 2026
+- Built ML models, data pipelines and business automation during two internships
+- Now building hands-on labs in routing, switching, network security and cloud
+- Based in Nairobi, Kenya
+
+### Experience
+
+| Role | Organisation | Period |
+|---|---|---|
+| Data Management Intern | Wakf Commissioners of Kenya | Apr – Jun 2026 |
+| Artificial Intelligence Intern | Teleperformance Malaysia | 2025 – 2026 |
+
+### Publication
 
 **Enhancing Diagnostic Accuracy for Breast Cancer Using Classical-Quantum Hybrid and Transfer Learning Technique**
-B. Riskhan, R. Alimam, **B. S. Mahaba**, Dua-e-Uswa, M. Gheisari, S. R. Sindiramutty.
-*Journal of Soft Computing and Data Mining*, 6(2), 41–56, 2025 (ICOCI 2025 special issue). [Paper](https://journal.uthm.edu.my/index.php/jscdm/article/view/22061)
-ResNet50 combined with variational quantum circuits on breast ultrasound images: 98.46% accuracy, against 94.6% for standard transfer learning.
+*Journal of Soft Computing and Data Mining*, 6(2), 2025 · [Read the paper](https://journal.uthm.edu.my/index.php/jscdm/article/view/22061)
+Hybrid ResNet50 and variational quantum circuit model on breast ultrasound images: 98.46% accuracy, against 94.6% for standard transfer learning.
 
-## Featured projects
+### Featured projects
 
-| Project | What it does | Stack |
+| Project | Summary | Stack |
 |---|---|---|
-| [QuantBench](https://github.com/mahaba254002/QuantBench) | Research workbench for quantitative trading signals: generate, simulate, test and track them from idea to submission | Python, FastAPI, React, ML |
-| [African Credit Scoring](https://github.com/mahaba254002/African-Credit-Scoring) | Predicts loan default risk for African borrowers | Python, scikit-learn |
-| [RasaVision](https://github.com/mahaba254002/rasavision-food-recognition) | Recognises Malaysian dishes from photos | Python, deep learning |
-| [E-commerce Dashboard](https://github.com/mahaba254002/Ecommerce-Dashboard) | Sales analysis with SQL and dashboards | SQL, BI |
-| [Codebase Analyser](https://github.com/mahaba254002/Codebase-Analyser) | Reads a code repository and summarises its structure | Python |
-| [Learning Management System](https://github.com/mahaba254002/Learning-Management-System) | Learning platform with courses, students and grading | Python, web |
+| [Networking & Security Labs](https://github.com/mahaba254002/networking-security-labs) | Documented labs: VLANs, OSPF, ACLs, NAT, device hardening, Nmap recon, Wireshark analysis | Cisco IOS, Packet Tracer, Kali, Nmap |
+| [QuantBench](https://github.com/mahaba254002/QuantBench) | Research workbench to generate, backtest and track quantitative trading signals | Python, FastAPI, React, ML |
+| [African Credit Scoring](https://github.com/mahaba254002/African-Credit-Scoring) | Model that predicts loan default risk for African borrowers | Python, scikit-learn |
+| [RasaVision](https://github.com/mahaba254002/rasavision-food-recognition) | Recognises Malaysian dishes from photos with YOLO | Python, deep learning |
+| [E-commerce Dashboard](https://github.com/mahaba254002/Ecommerce-Dashboard) | Sales analysis with SQL and an interactive dashboard | SQL, BI |
+| [Codebase Analyser](https://github.com/mahaba254002/Codebase-Analyser) | Scans a code repository and summarises its structure | Python |
 
-## Skills
+### Tech stack
 
-**Data and AI**
+**Networking & security**
 
-<img src="https://skillicons.dev/icons?i=python,sklearn,tensorflow,pytorch,mysql,postgres&theme=light" />
+![Cisco](https://img.shields.io/badge/Cisco%20IOS-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
+![Packet Tracer](https://img.shields.io/badge/Packet%20Tracer-049FD9?style=for-the-badge&logo=cisco&logoColor=white)
+![Nmap](https://img.shields.io/badge/Nmap-0E83CD?style=for-the-badge&logoColor=white)
+![Metasploit](https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white)
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
+![Kali Linux](https://img.shields.io/badge/Kali%20Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
 
-![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white) ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+**Cloud & infrastructure**
 
-**Web and backend**
+<img src="https://skillicons.dev/icons?i=aws,azure,linux,docker,bash,git&theme=dark" />
 
-<img src="https://skillicons.dev/icons?i=fastapi,react,ts,js,html,css,php,java&theme=light" />
+**Data & AI**
 
-**Cloud, networking and tools**
+<img src="https://skillicons.dev/icons?i=python,sklearn,tensorflow,pytorch,mysql,postgres&theme=dark" />
 
-<img src="https://skillicons.dev/icons?i=linux,docker,aws,azure,git,github,vscode&theme=light" />
+![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Power Automate](https://img.shields.io/badge/Power%20Automate-0066FF?style=for-the-badge&logo=powerautomate&logoColor=white)
 
-TCP/IP · subnetting · routing and switching · cloud fundamentals
+**Web**
+
+<img src="https://skillicons.dev/icons?i=fastapi,react,js,html,css&theme=dark" />
+
+---
+
+<p align="center">Portfolio: <a href="https://mahaba254002.github.io/portfolio/">mahaba254002.github.io/portfolio</a></p>
