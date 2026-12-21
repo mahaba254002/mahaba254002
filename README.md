@@ -8,6 +8,7 @@
 
 - BSc Computer Science (Data Science), Albukhary International University, 2026
 - Peer-reviewed publication in machine learning (JSCDM, 2025)
+- Research Consultant at WorldQuant, building predictive models for global markets
 - Delivered AI agents, workflow automation and data management in two internships
 - Seeking an MSc in Data Science, Applied AI, Computer Science, IT or Networking, and roles in data, AI and network security
 - Practical skills in routing, switching, network security and cloud (see the labs below)
@@ -17,6 +18,7 @@
 
 | Role | Organisation | Period |
 |---|---|---|
+| Research Consultant (contract) | WorldQuant | Sep 2026 – Present |
 | Data Management Intern | Wakf Commissioners of Kenya | Apr – Jun 2026 |
 | Artificial Intelligence Intern | Teleperformance Malaysia | 2025 – 2026 |
 
