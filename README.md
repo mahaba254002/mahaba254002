@@ -1,14 +1,16 @@
 <h1 align="center">Bakari Salim Mahaba</h1>
-<p align="center"><b>Data & AI · Networking · Cloud Security</b></p>
-<p align="center">Computer Science graduate (Data Science) and published ML researcher, now focused on secure, scalable networks and cloud systems.</p>
+<p align="center"><b>Data Science · Applied AI · Networking & Cloud Security</b></p>
+<p align="center">Computer Science graduate (Data Science) and published machine learning researcher, seeking an MSc and roles in data, AI and network security.</p>
 
 ---
 
 ### About
 
 - BSc Computer Science (Data Science), Albukhary International University, 2026
-- Built ML models, data pipelines and business automation during two internships
-- Now building hands-on labs in routing, switching, network security and cloud
+- Peer-reviewed publication in machine learning (JSCDM, 2025)
+- Delivered AI agents, workflow automation and data management in two internships
+- Seeking an MSc in Data Science, Applied AI, Computer Science, IT or Networking, and roles in data, AI and network security
+- Practical skills in routing, switching, network security and cloud (see the labs below)
 - Based in Nairobi, Kenya
 
 ### Experience
