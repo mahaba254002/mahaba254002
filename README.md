@@ -23,7 +23,7 @@ ResNet50 combined with variational quantum circuits on breast ultrasound images:
 | [RasaVision](https://github.com/mahaba254002/rasavision-food-recognition) | Recognises Malaysian dishes from photos | Python, deep learning |
 | [E-commerce Dashboard](https://github.com/mahaba254002/Ecommerce-Dashboard) | Sales analysis with SQL and dashboards | SQL, BI |
 | [Codebase Analyser](https://github.com/mahaba254002/Codebase-Analyser) | Reads a code repository and summarises its structure | Python |
-| [Scholarships Finder](https://github.com/mahaba254002/scholarships) | Finds fully funded master's scholarships | HTML, JavaScript |
+| [Learning Management System](https://github.com/mahaba254002/Learning-Management-System) | Learning platform with courses, students and grading | Python, web |
 
 ## Skills
 
