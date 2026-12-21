@@ -27,6 +27,18 @@ ResNet50 combined with variational quantum circuits on breast ultrasound images:
 
 ## Skills
 
-**Data and AI:** Python, pandas, NumPy, scikit-learn, deep learning, transfer learning, SQL, Power BI
-**Web and backend:** FastAPI, React, TypeScript, HTML/CSS, PHP, Java
-**Cloud and networking:** TCP/IP, subnetting, routing and switching, cloud fundamentals, Linux
+**Data and AI**
+
+<img src="https://skillicons.dev/icons?i=python,sklearn,tensorflow,pytorch,mysql,postgres&theme=light" />
+
+![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white) ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+
+**Web and backend**
+
+<img src="https://skillicons.dev/icons?i=fastapi,react,ts,js,html,css,php,java&theme=light" />
+
+**Cloud, networking and tools**
+
+<img src="https://skillicons.dev/icons?i=linux,docker,aws,azure,git,github,vscode&theme=light" />
+
+TCP/IP · subnetting · routing and switching · cloud fundamentals
