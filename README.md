@@ -35,7 +35,6 @@ Hybrid ResNet50 and variational quantum circuit model on breast ultrasound image
 | [Networking & Security Labs](https://github.com/mahaba254002/networking-security-labs) | Documented labs: VLANs, OSPF, ACLs, NAT, device hardening, Nmap recon, Wireshark analysis | Cisco IOS, Packet Tracer, Kali, Nmap |
 | [QuantBench](https://github.com/mahaba254002/QuantBench) | Research workbench to generate, backtest and track quantitative trading signals | Python, FastAPI, React, ML |
 | [African Credit Scoring](https://github.com/mahaba254002/African-Credit-Scoring) | Model that predicts loan default risk for African borrowers | Python, scikit-learn |
-| [Funded Masters Finder](https://mahaba254002.github.io/scholarships/) | Directory of 120+ fully funded master's scholarships open to Kenyan applicants, with deadlines and official links | JavaScript, HTML, CSS |
 | [RasaVision](https://github.com/mahaba254002/rasavision-food-recognition) | Recognises Malaysian dishes from photos with YOLO | Python, deep learning |
 | [E-commerce Dashboard](https://github.com/mahaba254002/Ecommerce-Dashboard) | Sales analysis with SQL and an interactive dashboard | SQL, BI |
 | [Codebase Analyser](https://github.com/mahaba254002/Codebase-Analyser) | Scans a code repository and summarises its structure | Python |
